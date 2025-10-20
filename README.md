@@ -148,7 +148,7 @@
         <button>View Project</button>
       </div>
       <div class="card">
-        <h3>Automation Test Scripts</h3>
+        <h3>Automation Scripts</h3>
         <p>Basic Selenium test automation scripts for practice.</p>
         <button>View Project</button>
       </div>
